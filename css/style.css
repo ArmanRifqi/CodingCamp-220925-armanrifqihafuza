@@ -1,0 +1,27 @@
+#photo-banner {
+    background: url('images/company-banner.jpg') no-repeat center center;
+    background-size: cover;
+    height: 350px; 
+    color: white; 
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.7);
+    padding: 0 !important; 
+    margin-bottom: 30px; 
+}
+
+img {
+  /* Mengatur lebar gambar menjadi 300 piksel */
+  width: 1200px;
+  
+  /* Mengatur tinggi gambar menjadi 200 piksel */
+  height: 400px;
+}
+
+@media (max-width: 300px) {
+    #photo-banner {
+        height: 100px;
+    }
+}
+
+body{
+    background-color: #ffffff;
+}

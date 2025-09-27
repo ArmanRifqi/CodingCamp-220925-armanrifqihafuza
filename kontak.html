@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hubungi Kami - Arman Company</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="css/style.css"> 
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid container">
+            <a class="navbar-brand" href="#">Arman Company Website</a>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="profile.html">Our Profile</a>
+                    </li> 
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="kontak.html">Contact Us</a> 
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container my-5">
+        <header class="text-center mb-5">
+            <h1 class="display-3 fw-bold text-primary">Hubungi Kami</h1>
+            <p class="lead">Kami siap mendengarkan proyek, pertanyaan, atau masukan dari Anda.</p>
+        </header>
+
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                
+                <div class="card shadow p-4 mb-5">
+                    <h2 class="card-title text-primary mb-4">Kirim Pesan (Message Us)</h2>
+                    <form id="messageForm">
+                        <div class="mb-3">
+                            <label for="name" class="form-label">Nama:</label>
+                            <input type="text" id="name" name="name" class="form-control" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email:</label>
+                            <input type="email" id="email" name="email" class="form-control" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label">Pesan:</label>
+                            <textarea id="message" name="message" class="form-control" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-lg w-100">Kirim Pesan</button>
+                    </form>
+                </div>
+                
+                <div id="resultContainer" class="alert alert-success mt-4 shadow-sm" style="display:none;">
+                    <h3 class="alert-heading">Data Terkirim:</h3>
+                    <p id="resultName"></p>
+                    <p id="resultEmail"></p>
+                    <p id="resultMessage"></p>
+                </div>
+
+                <div class="row mt-5 text-center">
+                    <div class="col-md-4">
+                        <div class="bg-light p-3 rounded h-100">
+                            <h5 class="text-dark">Email</h5>
+                            <p><a href="mailto:armanhafuzarifqi@gmail.com" class="text-decoration-none">armanhafuzarifqi@gmail.com</a></p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="bg-light p-3 rounded h-100">
+                            <h5 class="text-dark">Telepon</h5>
+                            <p>(+62) 856-9775-1690</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="bg-light p-3 rounded h-100">
+                            <h5 class="text-dark">Alamat</h5>
+                            <p>Depok, Komplek Deppen RRI Pemancar 9 No.8</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
